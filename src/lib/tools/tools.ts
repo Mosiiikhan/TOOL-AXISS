@@ -138,6 +138,48 @@ export const tools: Tool[] = [
       },
     ],
   },
+    {
+    slug: "merge-pdf",
+    title: "Merge PDF Files Online Free - Combine Multiple PDFs",
+    description:
+      "Combine multiple PDF files into one document for free. Arrange files in your preferred order and merge them privately in your browser. No signup or upload.",
+    category: "pdf",
+    faqs: [
+      {
+        q: "Are my PDF files uploaded to a server?",
+        a: "No. Your PDF files are processed inside your browser and never leave your device.",
+      },
+      {
+        q: "Can I change the order of PDF files before merging?",
+        a: "Yes. Arrange your PDF files in the order you want before merging them.",
+      },
+      {
+        q: "Can I merge more than two PDF files?",
+        a: "Yes. You can select multiple PDF files and combine them into one PDF.",
+      },
+    ],
+  },
+    {
+    slug: "split-pdf",
+    title: "Split PDF Online Free - Extract or Separate PDF Pages",
+    description:
+      "Split PDF files into separate documents, extract selected pages, or divide a PDF into page ranges. Free, private and processed in your browser.",
+    category: "pdf",
+    faqs: [
+      {
+        q: "Are my PDF files uploaded to a server?",
+        a: "No. Your PDF is processed inside your browser and never leaves your device.",
+      },
+      {
+        q: "Can I extract specific pages from a PDF?",
+        a: "Yes. Enter the page numbers or ranges you want to extract, such as 1, 3, 5-8.",
+      },
+      {
+        q: "Can I split every page into a separate PDF?",
+        a: "Yes. Choose the option to split every page into its own PDF file.",
+      },
+    ],
+  },
 ];
 
 export const getToolBySlug = (slug: string) =>

@@ -40,3 +40,16 @@ export {
   createZip,
   type ZipFile,
 } from "@/lib/tools/zip";
+export {
+  mergePdfs,
+  type MergePdfOptions,
+  type MergePdfResult,
+} from "./merge-pdf/convert";
+
+export {
+  splitPdf,
+  type SplitPdfMode,
+  type SplitPdfOptions,
+  type SplitPdfFileResult,
+  type SplitPdfResult,
+} from "./split-pdf/convert";

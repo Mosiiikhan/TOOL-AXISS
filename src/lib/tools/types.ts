@@ -21,7 +21,9 @@ export type ToolId =
   | "metadata-remover"
   | "image-to-pdf"
   | "pdf-to-jpg"
-  | "pdf-to-png";
+  | "pdf-to-png"
+  | "merge-pdf"
+  | "split-pdf";
 
 // Tool ko page ke hisaab se pehle se set karne wali settings
 export interface ToolPreset {

@@ -1,4 +1,5 @@
-﻿import type { MetadataRoute } from "next";
+﻿
+import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/tools/constants";
 import { publishedSeoPages } from "@/lib/seo";
 import { tools } from "@/lib/tools/tools";
@@ -17,21 +18,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/terms`, changeFrequency: "yearly", priority: 0.3 },
   ];
 
-  const toolPages = tools.map(
-    (t): Entry => ({
-      url: `${base}/tools/${t.slug}`,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    }),
-  );
+  const toolPages: Entry[] = tools.map((t) => ({
+    url: `${base}/tools/${t.slug}`,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
 
-  const seoPages = publishedSeoPages().map(
-    (p): Entry => ({
-      url: `${base}/tools/${p.slug}`,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    }),
-  );
+  const seoPages: Entry[] = publishedSeoPages().map((p) => ({
+    url: `${base}/tools/${p.slug}`,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
 
-  return [...staticPages, ...toolPages, ...seoPages];
+  // Remove duplicate URLs while preserving the first entry.
+  const allPages: Entry[] = [...staticPages, ...toolPages, ...seoPages];
+
+  const seen = new Set<string>();
+
+  const uniquePages = allPages.filter((page) => {
+    if (seen.has(page.url)) {
+      return false;
+    }
+
+    seen.add(page.url);
+    return true;
+  });
+
+  return uniquePages;
 }
