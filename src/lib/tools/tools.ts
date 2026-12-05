@@ -180,6 +180,28 @@ export const tools: Tool[] = [
       },
     ],
   },
+   {
+    slug: "compress-pdf",
+    title: "Compress PDF Online Free - Reduce PDF File Size",
+    description:
+      "Reduce PDF file size online for free without losing readability. Choose compression quality or target a specific KB/MB limit privately in your browser. No signup or upload.",
+    category: "pdf",
+    faqs: [
+      {
+        q: "Are my PDF files uploaded to a server?",
+        a: "No. Your PDF is compressed inside your browser and never leaves your device.",
+      },
+      {
+        q: "Can I compress a PDF to a specific KB or MB size?",
+        a: "Yes. Choose a quality preset or set a target file size such as 100KB, 200KB, 500KB, or 1MB.",
+      },
+      {
+        q: "Will compressing a PDF reduce text or image quality?",
+        a: "Balanced compression keeps text and images clear while reducing file size. Stronger compression reduces image resolution further to hit smaller targets.",
+      },
+    ],
+  },
+  
 ];
 
 export const getToolBySlug = (slug: string) =>

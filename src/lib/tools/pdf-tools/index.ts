@@ -53,3 +53,10 @@ export {
   type SplitPdfFileResult,
   type SplitPdfResult,
 } from "./split-pdf/convert";
+
+export {
+  compressPdfFile,
+  type PdfCompressionLevel,
+  type CompressPdfOptions,
+  type CompressPdfResult,
+} from "./compress-pdf/convert";

@@ -13,4 +13,6 @@ export const toolWorkspaces: Record<string, ComponentType<WorkspaceProps>> = {
   "pdf-to-png": dynamic(() => import("./PdfToPng")),
   "merge-pdf": dynamic(() => import("./MergePdf")),
   "split-pdf": dynamic(() => import("./SplitPdf")),
+  "compress-pdf": dynamic(() => import("./CompressPdf")),
+  
 };

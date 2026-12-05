@@ -23,11 +23,13 @@ export type ToolId =
   | "pdf-to-jpg"
   | "pdf-to-png"
   | "merge-pdf"
-  | "split-pdf";
+  | "split-pdf"
+  | "compress-pdf";
 
 // Tool ko page ke hisaab se pehle se set karne wali settings
 export interface ToolPreset {
   targetKB?: number;
+  compressionLevel?: "extreme" | "balanced" | "high";
   outputFormat?: "jpg" | "png" | "webp";
   accept?: string;
   width?: number;
