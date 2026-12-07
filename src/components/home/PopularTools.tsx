@@ -1,5 +1,9 @@
 ﻿import Link from "next/link";
-import ToolCard from "@/components/tools/ToolCard";
+import ToolCard, {
+  GROUP_ORDER,
+  GROUPS,
+  toolGroup,
+} from "@/components/tools/ToolCard";
 import { getSeoPage } from "@/lib/seo";
 import { tools } from "@/lib/tools/tools";
 
@@ -19,21 +23,37 @@ export default function PopularTools() {
     (p): p is NonNullable<typeof p> => Boolean(p),
   );
 
-  return (
-    <section className="mx-auto max-w-5xl px-4 py-16">
-      <h2 className="font-display text-3xl font-extrabold text-brand-900">
-        Pick a tool
-      </h2>
-      <p className="mt-2 max-w-xl text-slate-600">
-        Each tool works right in your browser. Add a picture and get your
-        result in seconds.
-      </p>
+  // Image, PDF aur metadata tools alag alag group mein
+  const sections = GROUP_ORDER.map((key) => ({
+    key,
+    items: tools.filter((t) => toolGroup(t) === key),
+  })).filter((s) => s.items.length > 0);
 
-      <div className="mt-8 grid gap-5 sm:grid-cols-3">
-        {tools.map((t) => (
-          <ToolCard key={t.slug} tool={t} />
-        ))}
-      </div>
+  return (
+    <section className="mx-auto max-w-6xl px-4 pb-12 pt-2 sm:pb-16 sm:pt-3">
+      <h2 className="font-display text-3xl font-extrabold text-brand-900">
+        ALL TOOLS
+      </h2>
+
+      {sections.map(({ key, items }) => (
+        <div key={key} className="mt-6">
+          <div className="flex items-center gap-3">
+            <span className={`h-6 w-1.5 rounded-full ${GROUPS[key].bar}`} />
+            <h3 className="font-display text-xl font-extrabold text-brand-900">
+              {GROUPS[key].title}
+            </h3>
+            <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-bold text-slate-600">
+              {items.length}
+            </span>
+          </div>
+
+          <div className="mt-4 grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+            {items.map((t) => (
+              <ToolCard key={t.slug} tool={t} titleAs="h4" />
+            ))}
+          </div>
+        </div>
+      ))}
 
       <h3 className="mt-14 font-display text-xl font-bold text-brand-900">
         Popular searches

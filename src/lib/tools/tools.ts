@@ -102,7 +102,7 @@ export const tools: Tool[] = [
   },
   {
     slug: "pdf-to-jpg",
-    title: "PDF to JPG Converter - Turn PDF Pages into JPG Images",
+    title: "PDF to JPG ",
     description:
       "Convert PDF pages to JPG images in your browser. Free, no signup, and your PDF never leaves your device.",
     category: "pdf",
@@ -123,7 +123,7 @@ export const tools: Tool[] = [
   },
   {
     slug: "pdf-to-png",
-    title: "PDF to PNG Converter - Turn PDF Pages into PNG Images",
+    title: "PDF to PNG ",
     description:
       "Convert PDF pages to sharp PNG images in your browser. Free, no signup, and your PDF never leaves your device.",
     category: "pdf",
@@ -140,7 +140,7 @@ export const tools: Tool[] = [
   },
     {
     slug: "merge-pdf",
-    title: "Merge PDF Files Online Free - Combine Multiple PDFs",
+    title: "Merge PDF ",
     description:
       "Combine multiple PDF files into one document for free. Arrange files in your preferred order and merge them privately in your browser. No signup or upload.",
     category: "pdf",
@@ -161,7 +161,7 @@ export const tools: Tool[] = [
   },
     {
     slug: "split-pdf",
-    title: "Split PDF Online Free - Extract or Separate PDF Pages",
+    title: "Split PDF ",
     description:
       "Split PDF files into separate documents, extract selected pages, or divide a PDF into page ranges. Free, private and processed in your browser.",
     category: "pdf",
@@ -182,7 +182,7 @@ export const tools: Tool[] = [
   },
    {
     slug: "compress-pdf",
-    title: "Compress PDF Online Free - Reduce PDF File Size",
+    title: "Compress PDF ",
     description:
       "Reduce PDF file size online for free without losing readability. Choose compression quality or target a specific KB/MB limit privately in your browser. No signup or upload.",
     category: "pdf",
