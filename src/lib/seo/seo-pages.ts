@@ -190,12 +190,12 @@ export const seoPages: SeoPage[] = [
 {
   slug: "compress-jpg",
   tool: "image-compressor",
-  title: "Compress JPG Online Free - Reduce JPEG File Size | Tool Axiis",
-  h1: "Compress JPG and JPEG Images Online",
+  title: "Compress JPG Online - Reduce JPG File Size Free | Tool Axiis",
+  h1: "Compress JPG and Reduce JPEG File Size Online",
   description:
-    "Compress JPG and JPEG images online for free. Reduce file size with a quality slider, right in your browser. No signup needed.",
+    "Compress JPG and JPEG images online for free. Reduce file size with a quality slider and preview the result. Works in your browser, no signup or upload.",
   intro:
-    "Make JPG and JPEG files smaller with this free online JPG compressor. Choose a compression preset or adjust the quality slider to find a balance between file size and image appearance. JPG compression is useful for reducing photo sizes before sharing, emailing, or adding images to a website. The result remains a JPG file, and your images are processed in your browser without being uploaded to a server.",
+    "Make JPG and JPEG files smaller with this free online JPG compressor. Choose a compression preset (Smallest file, Balanced or Best quality) or adjust the quality slider to find the right balance between file size and image appearance. Reducing the size of a JPG is useful before emailing photos, uploading them to a form, sharing them in a chat or adding them to a website, because smaller files upload faster and are easier to send. JPG uses lossy compression, so lowering the quality removes some image detail. Use the preview and the displayed file size to compare the result with the original before you download. For everyday photos, Balanced is a good starting point. Try not to compress the same JPG again and again, because quality drops each time it is saved; keep your original and compress from that. The result remains a JPG file, so it works anywhere JPG or JPEG is accepted, and your images are processed in your browser without being uploaded to a server. If a website asks for a specific size, such as 100KB or 1MB, try the related size-specific compressors.",
   steps: [
     "Add one or more JPG or JPEG images.",
     "Choose Smallest file, Balanced, or Best quality, or adjust the quality slider.",
@@ -208,12 +208,24 @@ export const seoPages: SeoPage[] = [
       a: "Add your JPG image, choose a compression preset or adjust the quality slider, and check the resulting file size. Download the compressed JPG when you are happy with the result.",
     },
     {
+      q: "How do I reduce JPG file size without losing quality?",
+      a: "JPG compression always removes some detail, but a higher quality setting keeps the loss small. Start with Balanced, compare the preview with the original and lower the quality only until the file size is small enough.",
+    },
+    {
       q: "What JPG quality setting should I use?",
       a: "Balanced is a useful starting point for everyday photos. Choose a higher quality when preserving detail matters more, or a lower quality when reducing file size is the priority.",
     },
     {
+      q: "Is JPG the same as JPEG?",
+      a: "Yes. JPG and JPEG are two names for the same image format, so this compressor works for both.",
+    },
+    {
       q: "Can I compress multiple JPG files at once?",
       a: "Yes. Add several JPG images, choose your compression settings, and use the available download options to save the results.",
+    },
+    {
+      q: "Are my images uploaded to a server?",
+      a: "No. Compression runs in your browser, so your images do not need to be uploaded to a server.",
     },
   ],
   preset: { outputFormat: "jpg" },
@@ -441,12 +453,12 @@ export const seoPages: SeoPage[] = [
 {
   slug: "compress-image-to-1mb",
   tool: "image-compressor",
-  title: "Compress Image to 1MB Online Free | Tool Axiis",
+  title: "Compress Image to 1MB Online Free - Photo Compressor | Tool Axiis",
   h1: "Compress Image to 1MB Online",
   description:
-    "Reduce a photo toward a 1MB file-size limit online for free. Browser-based image compression with no signup.",
+    "Compress a photo to 1MB online for free. Reduce image size toward a 1MB upload limit and preview the result in your browser. No signup needed.",
   intro:
-    "Some websites and application forms set a 1MB limit for image uploads. Use this free image compressor to reduce a larger photo toward that target, then check the final file size and preview before downloading. The amount of compression needed depends on the original image. This tool uses 1MB as 1,000KB, so compare the displayed size with the exact limit used by your destination website. Your image is processed in your browser.",
+    "Many websites, job portals, application forms and email services limit image uploads to 1MB. Photos taken on a modern phone are often several megabytes, so they can be rejected until you make them smaller. Use this free image compressor to reduce a larger photo toward a 1MB target, then check the final file size and preview before downloading. The amount of compression needed depends on the original image: a photo only slightly over the limit needs little change, while a very large image needs more, which can reduce visible quality. This tool uses 1MB as 1,000KB, so compare the displayed size with the exact limit used by your destination website, because some sites count 1MB as 1,024KB. If the file is still too large, try the image resizer to reduce the pixel dimensions as well. Your image is processed in your browser and is not uploaded to a server.",
   steps: [
     "Add the photo you need to reduce.",
     "Keep the target size set to 1 MB.",
@@ -466,6 +478,18 @@ export const seoPages: SeoPage[] = [
       q: "Will my photo lose quality when reduced to 1MB?",
       a: "It depends on the original file size and image detail. A photo that is only slightly over 1MB may need little compression, while a much larger image may need more.",
     },
+    {
+      q: "What if my image is still over 1MB after compressing?",
+      a: "Try the image resizer to lower the pixel dimensions, then compress again. Smaller dimensions usually give a smaller file than quality changes alone.",
+    },
+    {
+      q: "Can I compress a phone photo to 1MB?",
+      a: "Yes. Add the photo from your phone or computer and reduce it toward the 1MB target. Check the preview to make sure the result still looks good enough for your use.",
+    },
+    {
+      q: "Is my image uploaded when I compress it?",
+      a: "No. The image is processed in your browser and is not sent to a server.",
+    },
   ],
   preset: { targetKB: 1000 },
   related: [
@@ -475,7 +499,6 @@ export const seoPages: SeoPage[] = [
   ],
   published: true,
 },
-
   // ---------- CONVERT ----------
  
 {
@@ -531,12 +554,12 @@ export const seoPages: SeoPage[] = [
 {
   slug: "jpg-to-png",
   tool: "image-converter",
-  title: "JPG to PNG Converter Online Free | Tool Axiis",
+  title: "JPG to PNG Converter - Convert JPG to PNG Free | Tool Axiis",
   h1: "Convert JPG to PNG Online",
   description:
     "Convert JPG to PNG online for free. Turn JPG and JPEG images into PNG files directly in your browser. No signup or uploads required.",
   intro:
-    "Use this free JPG to PNG converter to turn JPG or JPEG images into PNG files online. PNG is a useful format for images that need lossless storage after conversion or compatibility with software and websites that require PNG files. Add your images, convert them in your browser, and download the PNG results without uploading your files to a server. You can also convert multiple images in one go. Keep in mind that converting JPG to PNG does not restore details already lost during JPG compression, and PNG files are often larger than the original JPG images.",
+    "Use this free JPG to PNG converter to turn JPG or JPEG images into PNG files online. If you need to convert JPG to PNG for software, websites or forms that require PNG, add your images, convert them in your browser and download the results without uploading your files to a server. You can also convert multiple images in one go. PNG uses lossless compression, which is useful when you want to save an image without applying another lossy compression step. Keep in mind that converting JPG to PNG does not restore details already lost during JPG compression, and PNG files are often larger than the original JPG images. JPG also does not support transparency, so the PNG will not have a transparent background. If file size matters, keep the original JPG or try the image compressor. JPG and JPEG are the same format, so this converter works for both.",
   steps: [
     "Select or drag and drop one or more JPG or JPEG images into the converter.",
     "Keep PNG selected as the output format.",
@@ -568,6 +591,18 @@ export const seoPages: SeoPage[] = [
       q: "Are my images uploaded to a server?",
       a: "No. Tool Axiis processes image conversion directly in your browser. Your images do not need to be uploaded to a server.",
     },
+    {
+      q: "Can I make a transparent PNG from a JPG?",
+      a: "Converting JPG to PNG does not remove the background. JPG has no transparency, so the PNG keeps the same background. To get a transparent background you need a background removal tool.",
+    },
+    {
+      q: "How can I reduce the size of a PNG made from a JPG?",
+      a: "PNG files made from photos are often larger than JPG files. You can try the image compressor on the result, or keep the original JPG when file size matters more than lossless storage.",
+    },
+    {
+      q: "Can I convert multiple JPG files to PNG at once?",
+      a: "Yes. Add several JPG or JPEG images, convert them together and download the PNG files.",
+    },
   ],
   preset: { outputFormat: "png", accept: "image/jpeg" },
   related: ["png-to-jpg", "jpg-to-webp", "compress-jpg"],
@@ -576,12 +611,12 @@ export const seoPages: SeoPage[] = [
 {
   slug: "webp-to-jpg",
   tool: "image-converter",
-  title: "WebP to JPG Converter Online Free | Tool Axiis",
-  h1: "Convert WebP to JPG Online",
+  title: "WebP to JPG Converter - Convert WebP to JPG Free | Tool Axiis",
+  h1: "Convert WebP to JPG / JPEG Online",
   description:
-    "Convert WebP images to JPG online for free. Make WebP files easier to use in forms, apps and photo editors. No signup or uploads.",
+    "Convert WebP to JPG or JPEG online for free. Adjust quality, preview the result and download in your browser. No signup or upload needed.",
   intro:
-    "Use this free WebP to JPG converter when an app, website or form does not accept a WebP image. Convert WebP files to the widely supported JPG format directly in your browser, without uploading your images to a server. You can adjust the JPG quality and check the output before downloading. JPG does not support transparency, so transparent areas in a WebP image are filled with white. If you need to keep a transparent background, choose WebP to PNG instead.",
+    "Use this free WebP to JPG converter when an app, website or form does not accept a WebP image. WebP is a modern image format used by many websites, so pictures you save from the web often end up as .webp files that some editors, upload forms and older devices cannot open. Add your WebP images, choose JPG as the output and convert them in your browser without uploading anything to a server. You can adjust the JPG quality and check the preview and file size before you download. JPG and JPEG are the same format, so the converted file works wherever JPEG is accepted. Keep in mind that JPG does not support transparency, so transparent areas in a WebP image are filled with a solid background, usually white. If you need to keep a transparent background, choose WebP to PNG instead. Converting does not add detail that is not already in the image, and the JPG file may be larger or smaller than the original WebP depending on the quality you choose. For photographs and graphics that do not need transparency, JPG is usually the most convenient format to share and upload.",
   steps: [
     "Select or drag and drop your WebP images into the converter.",
     "Choose JPG as the output format and adjust the quality if needed.",
@@ -594,12 +629,28 @@ export const seoPages: SeoPage[] = [
       a: "Add your WebP image to the converter, select JPG as the output format, adjust the quality if needed, and download the converted JPG file.",
     },
     {
+      q: "How do I convert WebP to JPEG?",
+      a: "Use the same steps: add the WebP image, keep JPG selected and download the result. JPG and JPEG are the same format, so the file works as a JPEG.",
+    },
+    {
+      q: "What is a WebP file?",
+      a: "WebP is an image format designed for the web. It often gives smaller file sizes than JPG or PNG, but some older apps, editors and upload forms do not accept it.",
+    },
+    {
+      q: "Why do images download as WebP?",
+      a: "Many websites serve images as WebP to load faster. When you save such an image, you may get a .webp file instead of a JPG, which you can convert here.",
+    },
+    {
       q: "Can I convert WebP to JPG for free?",
       a: "Yes. Tool Axiis lets you convert WebP images to JPG online for free, without creating an account.",
     },
     {
       q: "Will WebP to JPG keep transparency?",
       a: "No. JPG does not support transparent pixels. Transparent areas are filled with a solid background, usually white. Choose PNG if you need transparency.",
+    },
+    {
+      q: "Does converting WebP to JPG reduce quality?",
+      a: "JPG uses lossy compression, so some quality can be lost. Choose a higher quality setting to keep more detail, and check the preview before you download.",
     },
     {
       q: "Why should I convert WebP to JPG?",
@@ -703,12 +754,12 @@ export const seoPages: SeoPage[] = [
 {
   slug: "jfif-to-jpg",
   tool: "image-converter",
-  title: "JFIF to JPG Converter Online Free | Tool Axiis",
-  h1: "Convert JFIF to JPG Online",
+  title: "JFIF to JPG Converter - Convert JFIF to JPEG Free | Tool Axiis",
+  h1: "Convert JFIF to JPG / JPEG Online",
   description:
-    "Convert a JFIF file to JPG online for free. Make your JPEG image easier to use with apps and upload forms, right in your browser.",
+    "Convert JFIF to JPG or JPEG online for free. Fix .jfif files that websites and apps reject. Works in your browser with no signup or upload.",
   intro:
-    "A JFIF file is based on the JPEG image format, but some websites, apps and upload forms do not accept the .jfif file extension. Use this free JFIF to JPG converter to create a JPG file that is more widely accepted. Add your JFIF image and convert it in your browser without uploading it to a server. JPG and JPEG refer to the same commonly used image format, although the conversion process may re-encode the image depending on the tool's output settings.",
+    "Got a .jfif file that a website, app or upload form will not accept? JFIF is based on the JPEG format, but many forms only allow .jpg or .jpeg extensions. Some browsers on Windows also save downloaded images as .jfif, which can cause this problem. Use this free JFIF to JPG converter to create a JPG (JPEG) file that works almost everywhere. Add your .jfif image, convert it in your browser and download the result. Your image is never uploaded to a server. JPG and JPEG are two names for the same format, so the converted file works wherever JPEG is accepted.",
   steps: [
     "Select or drag and drop your .jfif image into the converter.",
     "Choose JPG as the output format if it is not already selected.",
@@ -736,6 +787,14 @@ export const seoPages: SeoPage[] = [
       q: "Is this JFIF to JPG converter free?",
       a: "Yes. Tool Axiis provides free JFIF to JPG conversion in your browser, without an account.",
     },
+    {
+  q: "How do I convert JFIF to JPEG?",
+  a: "Add your .jfif file to the converter, keep JPG selected and download the result. JPG and JPEG are the same format, so the downloaded file works as a JPEG.",
+    },
+    {
+  q: "Why do some images download as .jfif?",
+  a: "Some browsers save certain JPEG images with the .jfif extension. The image data is JPEG-based, but upload forms may not accept the extension, so converting to JPG fixes it.",
+    },
   ],
   preset: { outputFormat: "jpg", accept: "image/jpeg,.jfif" },
   related: ["jfif-to-png", "jfif-to-webp", "compress-jpg"],
@@ -744,12 +803,12 @@ export const seoPages: SeoPage[] = [
 {
   slug: "jfif-to-png",
   tool: "image-converter",
-  title: "JFIF to PNG Converter Online Free | Tool Axiis",
+  title: "JFIF to PNG Converter - Convert .jfif Images Free | Tool Axiis",
   h1: "Convert JFIF to PNG Online",
   description:
-    "Convert JFIF images to PNG online for free. Create PNG files for image editors and apps with browser-based conversion and no signup.",
+    "Convert JFIF to PNG online for free. Turn .jfif images into PNG files for editors and apps, right in your browser with no signup or upload.",
   intro:
-    "Convert JFIF to PNG when an image editor, design application or website needs a PNG file instead of a .jfif image. Tool Axiis converts your JFIF image to PNG directly in your browser, so you do not need to upload it to a server. PNG uses lossless compression for the converted image, but it cannot restore details that may already have been lost when the original JPEG was created. PNG files are often larger than JPEG-based files, especially for photographs.",
+    "Need to convert a JFIF file to PNG? A .jfif image is JPEG-based, and some image editors, design apps and websites do not accept it. Converting it to PNG gives you a format that is widely supported. Add your .jfif image, convert it in your browser and download the PNG without uploading it to a server. PNG uses lossless compression, but it cannot restore detail already lost in the original JPEG, and PNG files are often larger than JFIF or JPG files. If you only need a smaller, widely accepted photo file, JFIF to JPG may be the better choice.",
   steps: [
     "Add your .jfif image or images to the converter.",
     "Select PNG as the output format.",
@@ -776,6 +835,10 @@ export const seoPages: SeoPage[] = [
     {
       q: "Can I convert JFIF to PNG for free?",
       a: "Yes. Tool Axiis lets you convert JFIF images to PNG online for free, without signing up.",
+    },
+    {
+  q: "How do I open a .jfif file?",
+  a: "Many photo viewers and browsers can open .jfif files, but some apps cannot. Converting the file to PNG or JPG makes it easier to open, edit and upload.",
     },
   ],
   preset: { outputFormat: "png", accept: "image/jpeg,.jfif" },
@@ -953,44 +1016,48 @@ export const seoPages: SeoPage[] = [
   published: true,
 },
 {
-  slug: "gif-to-png",
+  slug: "gif-to-jpg",
   tool: "image-converter",
-  title: "GIF to PNG Converter Online Free | Tool Axiis",
-  h1: "Convert GIF to PNG Online",
+  title: "GIF to JPG Converter - Convert GIF to JPEG Free | Tool Axiis",
+  h1: "Convert GIF to JPG / JPEG Online",
   description:
-    "Convert GIF images to PNG online for free. Create a still PNG image in your browser with no signup or file upload.",
+    "Convert GIF to JPG or JPEG online for free. Turn a GIF into a still JPG for forms and apps, right in your browser with no signup or upload.",
   intro:
-    "Use this GIF to PNG converter when you need a PNG version of a GIF image for editing, sharing or use in an app. PNG supports transparency and is widely supported by image editors. A standard PNG file is a still image, so an animated GIF will not remain animated after conversion; the result is a still frame. Add your GIF and convert it in your browser without uploading the file to a server.",
+    "Need to convert a GIF to JPG? Many websites, forms and apps only accept JPG or JPEG images and reject GIF files. Add your GIF and create a JPG version directly in your browser, without uploading it to a server. JPG is a still image format, so an animated GIF becomes a single still picture rather than staying animated. JPG also does not support transparency, so transparent areas are filled with a solid background. JPG and JPEG are the same format, so the result works wherever JPEG is accepted.",
   steps: [
-    "Select or drag and drop your .gif file into the converter.",
-    "Choose PNG as the output format.",
-    "Check the preview of the still image produced from the GIF.",
-    "Download the PNG file to your device.",
+    "Add your .gif image to the converter.",
+    "Choose JPG as the output format and adjust quality if available.",
+    "Check the preview, keeping in mind that the result is a still image.",
+    "Download the converted JPG file.",
   ],
   faqs: [
     {
-      q: "How do I convert GIF to PNG?",
-      a: "Add your GIF file to the converter, select PNG as the output format, start the conversion and download the resulting PNG image.",
+      q: "How can I convert GIF to JPG online?",
+      a: "Add your GIF image, select JPG as the output format, start the conversion and download the JPG result.",
     },
     {
-      q: "Will an animated GIF stay animated as a PNG?",
-      a: "No. A standard PNG image is still, not an animation. Converting an animated GIF to PNG produces a still image rather than a moving animation.",
+      q: "How do I convert GIF to JPEG?",
+      a: "Use the same steps: add the GIF, keep JPG selected and download. JPG and JPEG are the same format, so the file works as a JPEG.",
     },
     {
-      q: "Does PNG keep transparent areas from a GIF?",
-      a: "PNG supports transparency, so transparent areas can be preserved in the converted image.",
+      q: "Will my animated GIF still move after converting to JPG?",
+      a: "No. JPG is a still image format. The converted result is a still picture, not an animation.",
     },
     {
-      q: "Why convert GIF to PNG?",
-      a: "PNG is useful when you need a still image for editing, design work or an app that accepts PNG but not GIF.",
+      q: "What happens to transparent areas when converting GIF to JPG?",
+      a: "JPG does not support transparency. Transparent areas in the GIF are filled with a solid background in the JPG result.",
     },
     {
-      q: "Can I convert GIF to PNG for free?",
-      a: "Yes. Tool Axiis lets you convert GIF images to PNG online for free, without signing up.",
+      q: "Why convert GIF to JPG?",
+      a: "Some forms, websites and apps request JPG or JPEG images. Converting a GIF to JPG can make a still image suitable for those upload requirements.",
+    },
+    {
+      q: "Is GIF to JPG conversion free?",
+      a: "Yes. Tool Axiis provides free GIF to JPG conversion in your browser, without an account.",
     },
   ],
-  preset: { outputFormat: "png", accept: "image/gif,.gif" },
-  related: ["gif-to-jpg", "png-to-jpg", "jpg-to-png"],
+  preset: { outputFormat: "jpg", accept: "image/gif,.gif" },
+  related: ["gif-to-png", "png-to-jpg", "webp-to-jpg"],
   published: true,
 },
 {
@@ -1699,34 +1766,42 @@ export const seoPages: SeoPage[] = [
 {
   slug: "resize-image-to-1920x1080",
   tool: "image-resizer",
-  title: "Resize Image to 1920x1080 - Free Full HD Image Resizer",
-  h1: "Resize an Image to 1920 x 1080 Pixels",
+  title: "Resize Image to 1920x1080 - Free Full HD Image Resizer | Tool Axiis",
+  h1: "Resize Image to 1920 x 1080 Pixels (Full HD)",
   description:
-    "Resize any picture to exactly 1920 x 1080 pixels online. Choose crop or stretch, preview the result and download for free.",
+    "Resize any image to 1920x1080 pixels online for free. Full HD 1080p size for wallpapers and slides. Choose crop or stretch. No signup or upload.",
   intro:
-    "Need an image with exact 1920 x 1080 pixel dimensions? This size is commonly known as Full HD and uses a 16:9 aspect ratio. It is useful for wallpapers, presentations, video graphics and other digital designs. Add your image and use the preset to resize it to 1920 x 1080 pixels. If your original picture has a different aspect ratio, choose Crop to fit to fill the frame or Stretch to keep the full image while changing its proportions. Your image is processed directly in your browser and is never uploaded.",
+    "Need to resize an image to 1920x1080 (1920 by 1080) pixels? This size is known as Full HD or 1080p and uses a 16:9 aspect ratio. It is a popular choice for desktop wallpapers, presentations, video graphics and website banners. Add your image and the 1920 x 1080 preset is applied for you. If your picture has a different shape, choose Crop to fit to fill the frame by trimming the edges, or Stretch to keep the whole image while changing its proportions. Preview the result before you download. Your image is processed in your browser and is never uploaded.",
   steps: [
-    "Add the image you want to resize.",
-    "Keep the preset at 1920 x 1080 pixels.",
+    "Add the image you want to resize to 1920x1080.",
+    "Keep the size set to 1920 x 1080 pixels.",
     "Choose Crop to fit or Stretch if the original image has a different shape.",
-    "Review the result and click Download image.",
+    "Review the preview and click Download image.",
   ],
   faqs: [
+    {
+      q: "How do I resize an image to 1920x1080?",
+      a: "Add your image, keep the 1920 x 1080 preset, choose Crop to fit or Stretch if needed and download the resized image.",
+    },
     {
       q: "What does 1920 x 1080 mean?",
       a: "It means the image is 1920 pixels wide and 1080 pixels tall. This is a Full HD resolution with a 16:9 aspect ratio.",
     },
     {
-      q: "Is 1920 x 1080 the same as Full HD?",
-      a: "Yes. 1920 x 1080 pixels is commonly referred to as Full HD or 1080p.",
+      q: "Is 1920 x 1080 the same as Full HD or 1080p?",
+      a: "Yes. 1920 x 1080 pixels is commonly called Full HD or 1080p.",
     },
     {
-      q: "Why does my image look blurry after resizing to 1920 x 1080?",
-      a: "If the original image is smaller than the requested dimensions, enlarging it cannot restore missing detail. A low-resolution source may therefore look soft at Full HD size.",
+      q: "Can I use a 1920x1080 image as a wallpaper?",
+      a: "Yes. It fits many standard 16:9 screens. For other screen shapes, the wallpaper may be cropped or scaled by your device.",
     },
     {
-      q: "Can I resize a picture to 1920 x 1080 without cropping?",
-      a: "Yes. Choose Stretch to keep the entire image, although the image may look distorted if its original proportions are different from 16:9.",
+      q: "Why does my image look blurry after resizing to 1920x1080?",
+      a: "If the original image is smaller than 1920 x 1080, enlarging it cannot restore missing detail. A low-resolution source may look soft at Full HD size.",
+    },
+    {
+      q: "Can I resize a picture to 1920x1080 without cropping?",
+      a: "Yes. Choose Stretch to keep the entire image, although it may look distorted if the original proportions are not 16:9.",
     },
   ],
   preset: { width: 1920, height: 1080 },
@@ -1781,34 +1856,42 @@ export const seoPages: SeoPage[] = [
 {
   slug: "resize-image-to-500x500",
   tool: "image-resizer",
-  title: "Resize Image to 500x500 - Free Online Square Image Resizer",
-  h1: "Resize an Image to 500 x 500 Pixels",
+  title: "Resize Image to 500x500 Pixels - Free Square Image Resizer | Tool Axiis",
+  h1: "Resize Image to 500 x 500 Pixels (Square)",
   description:
-    "Resize any image to a 500 x 500 pixel square for profile pictures, icons and thumbnails. Choose crop or stretch and download free.",
+    "Resize any image to 500x500 pixels online for free. Make a square profile picture, icon or thumbnail. Choose crop or stretch. No signup or upload.",
   intro:
-    "Need a square image with exact dimensions of 500 x 500 pixels? This free image resizer helps prepare pictures for profile images, small thumbnails, icons and other designs that require a square format. Add your photo and use the 500 x 500 preset to set the output dimensions. If your original image is rectangular, choose Crop to fit to fill the square or Stretch to keep the entire image while changing its proportions. Preview the result before downloading. Your image is processed in your browser without being uploaded.",
+    "Need to resize an image to 500x500 (500 by 500) pixels? This square size is popular for profile pictures, avatars, icons, small thumbnails and product images. Add your photo and the 500 x 500 preset is applied for you. If your picture is rectangular, choose Crop to fit to fill the square by trimming the edges, or Stretch to keep the whole image while changing its proportions. Preview the result before you download. For a profile picture, keep your face near the centre of the original photo so it stays visible after cropping. Your image is processed in your browser and is never uploaded.",
   steps: [
-    "Add the image you want to resize to a square.",
-    "Keep the dimensions set to 500 x 500 pixels.",
+    "Add the image you want to resize to 500x500.",
+    "Keep the size set to 500 x 500 pixels.",
     "If the original image is not square, choose Crop to fit or Stretch.",
     "Review the preview and click Download image.",
   ],
   faqs: [
     {
-      q: "What is a 500 x 500 pixel image used for?",
-      a: "A 500 x 500 square image can be useful for profile pictures, small thumbnails, icons and designs that require equal width and height.",
+      q: "How do I resize an image to 500x500 pixels?",
+      a: "Add your image, keep the 500 x 500 preset, choose Crop to fit or Stretch if needed and download the resized image.",
     },
     {
-      q: "How can I keep my face centred in a 500 x 500 image?",
-      a: "Crop to fit fills the square by cropping the image edges. Keep your face or main subject near the centre of the original picture to reduce the chance of cutting it off.",
+      q: "What is a 500 x 500 pixel image used for?",
+      a: "A 500 x 500 square image is useful for profile pictures, avatars, small thumbnails, icons and designs that need equal width and height.",
+    },
+    {
+      q: "Can I make a square profile picture from a rectangular photo?",
+      a: "Yes. Choose Crop to fit to fill the square by trimming the edges. Keep your face or main subject near the centre of the original photo so it is not cut off.",
+    },
+    {
+      q: "Should I use Crop to fit or Stretch?",
+      a: "Crop to fit keeps the proportions but trims the edges. Stretch keeps the whole image but can make it look squeezed or stretched.",
     },
     {
       q: "Can I resize an image to another square size?",
-      a: "Yes. You can use the pixel dimension controls to enter another width and height, including other square sizes.",
+      a: "Yes. Use the pixel dimension controls to enter another width and height, including other square sizes.",
     },
     {
       q: "Will a 500 x 500 image look blurry?",
-      a: "It depends on the original image resolution and quality. A large, clear source image generally produces a better result than a small image enlarged to 500 x 500 pixels.",
+      a: "It depends on the original resolution. A large, clear source usually gives a better result than a small image enlarged to 500 x 500 pixels.",
     },
   ],
   preset: { width: 500, height: 500 },

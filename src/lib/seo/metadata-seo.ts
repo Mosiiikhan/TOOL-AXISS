@@ -118,22 +118,34 @@ export const metadataSeoPages: SeoPage[] = [
     published: true,
   },
 
-  {
+     {
     slug: "check-photo-metadata",
     tool: "image-video-metadata-viewer",
-    title: "Check Photo Metadata Free | Tool Axiis",
-    h1: "Check Photo Metadata Online",
+    title: "Meta Data Checker - Check Photo & Image Metadata | Tool Axiis",
+    h1: "Check Photo Metadata - Free Metadata Checker",
     description:
-      "Check what information is stored in a photo. View available EXIF data, camera details, dates, GPS tags and image properties for free.",
+      "Free meta data checker to check photo, picture and image metadata online. See EXIF data, camera, date taken and GPS location. No signup or upload.",
     intro:
-      "Want to know what information is stored inside a picture before sharing it? Checking its metadata can reveal details such as the camera model, capture date, image dimensions and possibly its GPS location. Upload your photo to inspect the fields that are actually present. A missing field does not necessarily mean that a photo has been edited.",
+      "Use this free meta data checker to check photo metadata and see what information is stored inside a picture or image. You can check picture metadata, check image metadata or check photo details online to find out which camera took a picture, when it was captured or whether it contains a location. Add your image and the tool reads the metadata fields that are actually present in the file. Your photo is processed in your browser, so it is not uploaded to a server. Metadata is information saved together with the image, separate from the picture you see. Depending on the file, it can include the camera or phone model, lens details, exposure settings such as ISO, aperture and shutter speed, the date and time the photo was taken, image dimensions, software tags and GPS coordinates. Much of this is stored in a standard called EXIF, which is why you may also see it called EXIF data. Checking metadata is useful in several situations. You may want to find out when a picture was originally taken, confirm which device captured it, or check whether a photo contains location information before you share it online. Photographers use it to review camera settings, and many people use it simply to understand what hidden details their images carry. To check the metadata of an image, choose the file, add it to the checker and read the results. The tool works with common photo formats, including HEIC and HEIF photos from an iPhone. What you see depends on the file itself. Some cameras record a lot of detail, while others record very little, and screenshots usually contain little or no camera information. It is also normal for metadata to be missing. Many messaging apps, social networks and websites remove or change metadata when an image is uploaded, downloaded or compressed. A missing field does not necessarily mean that a photo has been edited, and metadata alone cannot reliably prove whether an image is original. For the most complete results, check the original file straight from your camera or phone. Checking metadata only reads the information in your file. It does not remove or change anything in the photo. If you find GPS location or other details that you would rather not share, you can use the metadata remover to create a cleaned copy before sending the image to someone else.",
     steps: [
-      "Choose the photo you want to check.",
-      "Upload it through the browser-based file selector.",
-      "Allow the viewer to inspect its metadata.",
-      "Check the results for camera, date, GPS and other available fields.",
+      "Choose the photo or image you want to check.",
+      "Add it to the metadata checker.",
+      "Wait a moment while the tool reads the metadata stored in the file.",
+      "Review the camera, date, GPS and image details that are available.",
     ],
     faqs: [
+      {
+        q: "What is a meta data checker?",
+        a: "A meta data checker is a tool that reads the information stored inside a photo or image, such as the camera model, date taken, GPS location and image properties, and shows it to you.",
+      },
+      {
+        q: "How do I check the metadata of an image?",
+        a: "Choose the image, add it to the metadata checker and read the results. The tool shows the camera, date, GPS and image details that are stored in the file.",
+      },
+      {
+        q: "What is metadata in a photo?",
+        a: "Photo metadata is information saved together with the image, such as the camera or phone model, capture date, exposure settings, image size, software details and sometimes GPS coordinates. Much of it is stored as EXIF data.",
+      },
       {
         q: "Can metadata tell me whether a photo was edited?",
         a: "Metadata may contain software or editing information, but it cannot reliably prove whether a photo has been edited. Some applications also remove or change metadata.",
@@ -143,8 +155,20 @@ export const metadataSeoPages: SeoPage[] = [
         a: "If the original capture date is stored in the file and can be read, the viewer may display it. Files shared through apps may have missing or changed dates.",
       },
       {
+        q: "Can I check where a photo was taken?",
+        a: "If the camera or phone recorded GPS coordinates and they are still in the file, the checker can show them. Many apps remove location data, so some photos show none.",
+      },
+      {
+        q: "Why does my photo show little or no metadata?",
+        a: "Screenshots, edited images and files shared through messaging apps or social networks often have metadata removed or changed. Check the original file from your camera or phone for fuller results.",
+      },
+      {
         q: "Does checking metadata change my photo?",
         a: "No. The viewer inspects the file and displays available information. It does not remove or modify the original photo.",
+      },
+      {
+        q: "Is my photo uploaded when I check its metadata?",
+        a: "No. The image is processed inside your browser and is not sent to our server.",
       },
     ],
     preset: {},
@@ -155,7 +179,6 @@ export const metadataSeoPages: SeoPage[] = [
     ],
     published: true,
   },
-
   {
     slug: "view-gps-location-in-photo",
     tool: "image-video-metadata-viewer",
