@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -6,6 +7,12 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import Button from "@/components/ui/Button";
 import { SITE_NAME } from "@/lib/tools/constants";
+
+// PWA INSTALLATION: Browser install prompt type
+type BeforeInstallPromptEvent = Event & {
+  prompt: () => Promise<void>;
+  userChoice: Promise<{ outcome: "accepted" | "dismissed" }>;
+};
 
 const links = [
   { href: "/", label: "Home" },
@@ -54,6 +61,12 @@ export default function Header() {
   const [mounted, setMounted] = useState(false); // portal sirf client par
   const [menuOpen, setMenuOpen] = useState(false); // desktop Tools menu
 
+  // PWA INSTALLATION: States
+  const [installPrompt, setInstallPrompt] =
+    useState<BeforeInstallPromptEvent | null>(null);
+  const [isInstalled, setIsInstalled] = useState(false);
+  const [isIOS, setIsIOS] = useState(false);
+
   useEffect(() => {
     setMounted(true);
   }, []);
@@ -86,6 +99,55 @@ export default function Header() {
     };
   }, [isOpen]);
 
+  // PWA INSTALLATION: Detect installation and browser support
+  useEffect(() => {
+    const standalone =
+      window.matchMedia("(display-mode: standalone)").matches ||
+      (navigator as Navigator & { standalone?: boolean }).standalone === true;
+
+    setIsInstalled(standalone);
+
+    const ios =
+      /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+    setIsIOS(ios);
+
+    const handleBeforeInstall = (event: Event) => {
+      event.preventDefault();
+      setInstallPrompt(event as BeforeInstallPromptEvent);
+    };
+
+    const handleAppInstalled = () => {
+      setIsInstalled(true);
+      setInstallPrompt(null);
+    };
+
+    window.addEventListener("beforeinstallprompt", handleBeforeInstall);
+    window.addEventListener("appinstalled", handleAppInstalled);
+
+    return () => {
+      window.removeEventListener("beforeinstallprompt", handleBeforeInstall);
+      window.removeEventListener("appinstalled", handleAppInstalled);
+    };
+  }, []);
+
+  // PWA INSTALLATION: Handle install button click
+  const handleInstall = async () => {
+    if (isIOS) {
+      window.alert(
+        "To install Tool Axiis, open this website in Safari, tap the Share button, and select 'Add to Home Screen'."
+      );
+      return;
+    }
+
+    if (!installPrompt) return;
+
+    await installPrompt.prompt();
+    await installPrompt.userChoice;
+    setInstallPrompt(null);
+  };
+
   // Home sirf "/" par active ho, baqi links apne andar ke pages par bhi
   const isActive = (href: string) =>
     href === "/"
@@ -94,9 +156,9 @@ export default function Header() {
 
   const logo = (
     <>
-     <span className="grid size-9 place-items-center rounded-xl bg-linear-to-br from-[#0B2545] via-[#123B50] to-[#087E9B] shadow-lg shadow-[#087E9B]/30 ring-1 ring-white/20">
-  <img src="/logo.svg" alt="" className="size-6" />
-</span>
+      <span className="grid size-9 place-items-center rounded-xl bg-linear-to-br from-[#0B2545] via-[#123B50] to-[#087E9B] shadow-lg shadow-[#087E9B]/30 ring-1 ring-white/20">
+        <img src="/logo.svg" alt="" className="size-6" />
+      </span>
       <span className="font-display text-xl font-extrabold tracking-tight text-brand-900">
         {SITE_NAME}
       </span>
@@ -326,6 +388,32 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-2">
+            {/* PWA INSTALLATION: Install App button */}
+            {!isInstalled && (installPrompt || isIOS) && (
+              <button
+                type="button"
+                onClick={() => void handleInstall()}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-brand-600 px-3 py-2 text-xs font-semibold text-white shadow-md shadow-brand-600/20 transition hover:bg-brand-700 sm:text-sm"
+                aria-label="Install Tool Axiis app"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  className="size-4"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3v12m-5-5 5 5 5-5" />
+                  <path d="M5 17v3h14v-3" />
+                </svg>
+                <span className="hidden sm:inline">Install App</span>
+                <span className="sm:hidden">Install</span>
+              </button>
+            )}
+
             <div className="hidden md:block">
               <Button href="/tools">All tools</Button>
             </div>

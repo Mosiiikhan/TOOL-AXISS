@@ -1,5 +1,5 @@
 
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Plus_Jakarta_Sans } from "next/font/google";
 
 import { GoogleAnalytics } from "@next/third-parties/google";
@@ -51,6 +51,12 @@ export const metadata: Metadata = {
   other: {
     "google-adsense-account": "ca-pub-9633275747949590",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#123B50",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
