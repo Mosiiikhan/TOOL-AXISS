@@ -6,6 +6,7 @@ import ToolCard, {
 } from "@/components/tools/ToolCard";
 import { getSeoPage } from "@/lib/seo";
 import { tools } from "@/lib/tools/tools";
+import type { Tool } from "@/lib/tools/types";
 
 const POPULAR = [
   "compress-image-to-100kb",
@@ -18,6 +19,24 @@ const POPULAR = [
   "resize-image-in-pixels",
 ];
 
+// SEO-only pages: registry mein nahi, sirf PDF Tools section mein card ki soorat mein
+const SEO_PDF_SLUGS = ["jpg-to-pdf", "png-to-pdf"];
+
+// Slug, title aur description seedha maujooda SEO definitions se aate hain
+const seoPdfCards: Tool[] = SEO_PDF_SLUGS.flatMap((slug) => {
+  const page = getSeoPage(slug);
+  if (!page || !page.published) return [];
+    const card: Tool = {
+    slug: page.slug,
+    // Sirf card ke liye chhota naam: "JPG to PDF Converter Free Online" -> "JPG to PDF"
+    title: page.title.split(/ [-|] /)[0].replace(/\s+Converter\b.*$/i, ""),
+    description: page.description,
+    category: "pdf",
+    faqs: page.faqs,
+  };
+  return [card];
+});
+
 export default function PopularTools() {
   const pages = POPULAR.map(getSeoPage).filter(
     (p): p is NonNullable<typeof p> => Boolean(p),
@@ -26,7 +45,10 @@ export default function PopularTools() {
   // Image, PDF aur metadata tools alag alag group mein
   const sections = GROUP_ORDER.map((key) => ({
     key,
-    items: tools.filter((t) => toolGroup(t) === key),
+       items: [
+      ...(key === "pdf" ? seoPdfCards : []),
+      ...tools.filter((t) => toolGroup(t) === key),
+    ],
   })).filter((s) => s.items.length > 0);
 
   return (

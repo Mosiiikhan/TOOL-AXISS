@@ -1,13 +1,32 @@
 import ToolCard from "@/components/tools/ToolCard";
 import { tools } from "@/lib/tools/tools";
+import { getSeoPage } from "@/lib/seo";
+import type { Tool } from "@/lib/tools/types";
 
 const METADATA_SLUGS = ["image-video-metadata-viewer", "metadata-remover"];
+
+// SEO-only pages: registry mein nahi, sirf homepage par card ki soorat mein
+const SEO_PDF_SLUGS = ["jpg-to-pdf", "png-to-pdf"];
+
+// Title, description aur slug seedha maujooda SEO definitions se aate hain
+const seoPdfCards: Tool[] = SEO_PDF_SLUGS.flatMap((slug) => {
+  const page = getSeoPage(slug);
+  if (!page || !page.published) return [];
+  const card: Tool = {
+    slug: page.slug,
+    title: page.title,
+    description: page.description,
+    category: "pdf",
+    faqs: page.faqs,
+  };
+  return [card];
+});
 
 const groups = [
   {
     id: "pdf",
     title: "PDF Tools",
-    items: tools.filter((t) => t.category === "pdf"),
+    items: [...tools.filter((t) => t.category === "pdf"), ...seoPdfCards],
   },
   {
     id: "image",

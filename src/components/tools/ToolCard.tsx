@@ -135,6 +135,12 @@ const ICONS: Record<string, ReactNode> = {
   ),
 };
 
+// SEO-only pages ka apna icon nahi hota, woh asal tool ka icon use karte hain
+const ICON_ALIAS: Record<string, string> = {
+  "jpg-to-pdf": "image-to-pdf",
+  "png-to-pdf": "image-to-pdf",
+};
+
 // Jis tool ka icon upar nahi, uske liye saada grid
 const FALLBACK = (
   <>
@@ -172,13 +178,13 @@ export default function ToolCard({
           strokeLinejoin="round"
           aria-hidden="true"
         >
-          {ICONS[tool.slug] ?? FALLBACK}
+          {ICONS[ICON_ALIAS[tool.slug] ?? tool.slug] ?? FALLBACK}
         </svg>
       </span>
 
       <div className="min-w-0 flex-1">
-        <Title className="font-display text-base font-bold leading-snug text-brand-900">
-          {tool.title.split(" - ")[0]}
+                <Title className="font-display text-base font-extrabold leading-snug text-brand-900">
+          {tool.title.split(/ [-|] /)[0]}
         </Title>
         <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-slate-600">
           {tool.description}
