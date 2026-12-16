@@ -31,6 +31,19 @@ function lookup(slug: string): Tool | undefined {
   return s ? seoAsTool(s) : undefined;
 }
 
+// Har SEO page agle 4 pages ko link karta hai (same tool wale saath rehte hain).
+function getNearbyPages(slug: string): SeoPage[] {
+  const sorted = [...publishedSeoPages()].sort((a, b) =>
+    a.tool.localeCompare(b.tool),
+  );
+  const index = sorted.findIndex((p) => p.slug === slug);
+  if (index === -1) return [];
+
+  return [1, 2, 3, 4]
+    .map((n) => sorted[(index + n) % sorted.length])
+    .filter((p) => p.slug !== slug);
+}
+
 export function generateStaticParams() {
   return [
     ...tools.map((t) => ({ slug: t.slug })),
@@ -72,6 +85,8 @@ export default async function ToolPage({ params }: Props) {
       )
     : [];
 
+  const nearbyPages = seo ? getNearbyPages(slug) : [];
+
   return (
     <>
       <JsonLd data={toolJsonLd(shellTool, seo?.h1)} />
@@ -79,18 +94,25 @@ export default async function ToolPage({ params }: Props) {
         <Workspace preset={seo?.preset} />
       </ToolPageShell>
       <ToolSeoLinks pages={moreSeoPages} />
+      <ToolSeoLinks pages={nearbyPages} title="Related guides" />
     </>
   );
 }
 
-function ToolSeoLinks({ pages }: { pages: SeoPage[] }) {
+function ToolSeoLinks({
+  pages,
+  title = "Popular searches for this tool",
+}: {
+  pages: SeoPage[];
+  title?: string;
+}) {
   if (pages.length === 0) return null;
 
   return (
     <section className="bg-white pb-16 pt-4 sm:pb-20">
       <div className="mx-auto max-w-5xl px-4">
         <h2 className="font-display text-xl font-bold text-brand-900 sm:text-2xl">
-          Popular searches for this tool
+          {title}
         </h2>
         <div className="mt-4 flex flex-wrap gap-2.5">
           {pages.map((p) => (
