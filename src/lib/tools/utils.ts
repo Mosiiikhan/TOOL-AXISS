@@ -1,4 +1,3 @@
-
 export function formatBytes(bytes: number): string {
   if (bytes === 0) return "0 B";
 
@@ -12,7 +11,15 @@ export function formatBytes(bytes: number): string {
   return `${value.toFixed(i === 0 ? 0 : 1)} ${units[i]}`;
 }
 
+// GA4 mein download ka event bhejta hai (file ka naam nahi jata).
+function trackDownload() {
+  const { gtag } = window as Window & { gtag?: (...args: unknown[]) => void };
+  gtag?.("event", "tool_download", { tool_name: window.location.pathname });
+}
+
 export function downloadBlob(blob: Blob, filename: string) {
+  trackDownload();
+
   const url = URL.createObjectURL(blob);
 
   const a = document.createElement("a");
