@@ -1,14 +1,15 @@
+import { buildMetadata } from "@/lib/metadata";
 import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import PolicyContent from "@/components/pages/PolicyContent";
 import { privacyPolicy } from "@/lib/legal/privacy";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy",
+export const metadata = buildMetadata({
+  title: "Privacy Policy: Files and Cookies",
   description:
-    "Read how Tool Axiis handles your information. Your images are processed in your browser and are never uploaded to our servers.",
-};
-
+    "Read how Tool Axiis handles your files, cookies, advertising and personal information when you use our free online image and PDF tools.",
+  path: "/privacy",
+});
 export default function PrivacyPage() {
   return (
     <>

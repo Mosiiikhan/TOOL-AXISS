@@ -8,11 +8,11 @@ export interface ToolFAQ {
 export interface Tool {
   slug: string;
   title: string;
+  seoTitle?: string;
   description: string;
   category: ToolCategory;
   faqs: ToolFAQ[];
 }
-
 export type ToolId =
   | "image-compressor"
   | "image-converter"

@@ -1,13 +1,14 @@
+import { buildMetadata } from "@/lib/metadata";
 import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import AboutContent from "@/components/pages/AboutContent";
 
-export const metadata: Metadata = {
-  title: "About Us",
+export const metadata = buildMetadata({
+  title: "About Our Free Image and PDF Tools",
   description:
-    "Learn why we built Tools Axiis: free online tools that run in your browser, with no sign-up and no file uploads.",
-};
-
+    "Learn about Tool Axiis, a collection of free online tools for images, PDF files and photo metadata, built to be simple and quick to use.",
+  path: "/about",
+});
 export default function AboutPage() {
   return (
     <>

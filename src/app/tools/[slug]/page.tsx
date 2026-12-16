@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const meta = tool ?? seo;
   if (!meta) return {};
   return buildMetadata({
-    title: meta.title,
+    title: tool?.seoTitle ?? meta.title,
     description: meta.description,
     path: `/tools/${slug}`,
   });

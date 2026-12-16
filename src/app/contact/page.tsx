@@ -1,12 +1,14 @@
+import { buildMetadata } from "@/lib/metadata";
 import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import ContactContent from "@/components/pages/ContactContent";
 
-export const metadata: Metadata = {
-  title: "Contact Us",
+export const metadata = buildMetadata({
+  title: "Contact Us for Help and Feedback",
   description:
-    "Have a question, feedback or an idea for a new tool? Get in touch with the Tool Axiis team by email.",
-};
+    "Contact the Tool Axiis team to report a problem, ask a question, suggest a new tool or share feedback about our free image, PDF and other tools.",
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

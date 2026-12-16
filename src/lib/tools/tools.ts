@@ -102,7 +102,8 @@ export const tools: Tool[] = [
   },
   {
     slug: "pdf-to-jpg",
-    title: "PDF to JPG ",
+        title: "PDF to JPG",
+        seoTitle: "PDF to JPG Converter, Free and Online | Tool Axiis",
     description:
       "Convert PDF pages to JPG images in your browser. Free, no signup, and your PDF never leaves your device.",
     category: "pdf",
@@ -123,7 +124,8 @@ export const tools: Tool[] = [
   },
   {
     slug: "pdf-to-png",
-    title: "PDF to PNG ",
+        title: "PDF to PNG",
+    seoTitle: "PDF to PNG Converter, Free and Online | Tool Axiis",
     description:
       "Convert PDF pages to sharp PNG images in your browser. Free, no signup, and your PDF never leaves your device.",
     category: "pdf",
@@ -140,7 +142,8 @@ export const tools: Tool[] = [
   },
     {
     slug: "merge-pdf",
-    title: "Merge PDF ",
+        title: "Merge PDF",
+    seoTitle: "Merge PDF Files Online for Free | Tool Axiis",
     description:
       "Combine multiple PDF files into one document for free. Arrange files in your preferred order and merge them privately in your browser. No signup or upload.",
     category: "pdf",
