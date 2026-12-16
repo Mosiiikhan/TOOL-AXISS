@@ -765,7 +765,7 @@ export default function SplitPdf(_props: WorkspaceProps) {
             <div className="flex h-14 w-11 shrink-0 items-center justify-center overflow-hidden rounded-md border border-slate-200 bg-white">
               <img
                 src={pages[0].thumbnail}
-                alt=""
+                alt="Preview of the first PDF page"
                 className="h-full w-full object-contain"
               />
             </div>

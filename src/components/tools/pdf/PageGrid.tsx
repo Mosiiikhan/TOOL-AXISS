@@ -67,7 +67,7 @@ export default function PageGrid({
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
                       src={p.url}
-                      alt=""
+                      alt="PDF page preview"
                       className="size-full object-contain"
                       draggable={false}
                     />

@@ -143,7 +143,7 @@ export default function MetadataRemover() {
         <div className="grid size-20 shrink-0 place-items-center overflow-hidden rounded-xl border border-brand-200 bg-brand-100 text-xs font-extrabold text-brand-700">
           {info && previewUrl && info.kind !== "mp4" ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={previewUrl} alt="" className="size-full object-cover" />
+            <img src={previewUrl} alt="Preview of the selected image" className="size-full object-cover" />
           ) : info && previewUrl ? (
             <video
               src={previewUrl}
