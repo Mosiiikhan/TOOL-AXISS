@@ -1803,12 +1803,21 @@ export const seoPages: SeoPage[] = [
       q: "Can I resize a picture to 1920x1080 without cropping?",
       a: "Yes. Choose Stretch to keep the entire image, although it may look distorted if the original proportions are not 16:9.",
     },
+        {
+      q: "Is this a 1920x1080 image converter?",
+      a: "Yes, for image dimensions. Add a photo or picture to convert it to 1920 x 1080 pixels, choose Crop to fit or Stretch if its shape is different, and download the result.",
+    },
+    {
+      q: "Can I make a 1080x1920 portrait image instead?",
+      a: "Yes. Enter 1080 as the width and 1920 as the height. This 9:16 shape suits phone wallpapers and vertical stories.",
+    },
   ],
   preset: { width: 1920, height: 1080 },
   related: [
     "resize-image-in-pixels",
     "resize-image-for-youtube-thumbnail",
     "resize-image-to-1280x720",
+    
   ],
   published: true,
 },
@@ -1856,7 +1865,7 @@ export const seoPages: SeoPage[] = [
 {
   slug: "resize-image-to-500x500",
   tool: "image-resizer",
-  title: "Resize Image to 500x500 Pixels - Free Square Image Resizer | Tool Axiis",
+  title: "Resize Image to 500x500 Pixels Online Free | Tool Axiis",
   h1: "Resize Image to 500 x 500 Pixels (Square)",
   description:
     "Resize any image to 500x500 pixels online for free. Make a square profile picture, icon or thumbnail. Choose crop or stretch. No signup or upload.",
@@ -1899,6 +1908,7 @@ export const seoPages: SeoPage[] = [
     "resize-image-in-pixels",
     "resize-image-for-instagram",
     "compress-image-to-50kb",
+    "resize-image-to-1920x1080",
   ],
   published: true,
 },

@@ -621,6 +621,7 @@ export const mergePdfSeoPages: SeoPage[] = [
       "merge-pdf-without-uploading",
       "merge-pdf",
       "merge-pdf-and-edit",
+       "merge-invoices-and-receipts-into-one-pdf",
     ],
   }),
 
@@ -758,6 +759,7 @@ export const mergePdfSeoPages: SeoPage[] = [
       "image-to-pdf",
       "merge-pdf",
       "merge-pdf-for-visa-application",
+      "merge-invoices-and-receipts-into-one-pdf",
     ],
   }),
 
@@ -797,12 +799,17 @@ export const mergePdfSeoPages: SeoPage[] = [
         q: "Are my financial records kept private?",
         a: "Yes. The files are processed in your browser and are not uploaded to a server.",
       },
+      {
+        q: "My receipts are phone photos. Can I add them?",
+        a: "Merge PDF accepts PDF files, so first turn your receipt photos into a PDF with the Image to PDF tool. Then add that PDF here along with your invoices.",
+      },
     ],
-    related: [
+        related: [
       "merge-bank-statements-into-one-pdf",
       "merge-pdf-and-edit",
       "merge-pdf",
       "merge-pdf-without-uploading",
+      "image-to-pdf",
     ],
   }),
 
