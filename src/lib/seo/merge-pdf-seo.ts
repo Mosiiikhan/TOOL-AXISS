@@ -571,6 +571,7 @@ export const mergePdfSeoPages: SeoPage[] = [
       },
     ],
     related: [
+      "merge-scanned-documents-into-one-pdf",
       "merge-degree-and-transcript-pdf",
       "merge-pdf-and-edit",
       "merge-pdf",
@@ -675,9 +676,9 @@ export const mergePdfSeoPages: SeoPage[] = [
     title: "Merge Documents Into One PDF for University Admission",
     h1: "Merge Your University Admission Documents Into One PDF",
     description:
-      "Combine transcripts, degree certificates, statement of purpose and ID into one admission PDF. Reorder, sign and download free.",
-    intro:
-      "Admission portals often have limited upload slots, such as one field for academic documents. Merge your transcripts, certificates, CV, motivation letter and language test result into a clear, ordered package. Admissions staff review many applications, and a tidy, well-labelled PDF makes yours easier to read.",
+  "Combine transcripts, degree certificates, CV, motivation letter and ID into one admission PDF. Reorder pages and download free. Files stay in your browser.",
+intro:
+  "Many universities ask you to upload your application documents as a single PDF, or give you just one upload slot for academic records. Merge your transcripts, degree certificate, CV, motivation letter, language test result and ID into one clear, ordered file. If a university asks for a certificate together with its legalisation or sworn translation, place those pages right after the original so reviewers see them as one document. Admissions staff review many applications, and a tidy, well-labelled PDF makes yours easier to read.",
     steps: [
       "Read the portal's instructions on file format, size and number of uploads.",
       "Gather your documents: transcripts, certificates, CV, motivation letter and test reports.",
@@ -687,33 +688,46 @@ export const mergePdfSeoPages: SeoPage[] = [
       "Name the file clearly, for example Lastname-Firstname-Admission-Documents.pdf.",
     ],
     faqs: [
-      {
-        q: "Should I merge everything into one admission PDF?",
-        a: "Only if the portal allows it or has a single upload slot. If it has separate fields for each document, upload them separately as asked.",
-      },
-      {
-        q: "What order do admissions offices like?",
-        a: "Usually the order the application guide lists. If none is given, a sensible order is the application form, transcripts, certificates, CV, motivation letter, then test results.",
-      },
-      {
-        q: "Can I add a title page?",
-        a: "Yes. Create a one-page PDF with your name and a contents list, and put it first in the merge. You can also type the text on the first page with the Text tool.",
-      },
-      {
-        q: "My documents are scans. Will they stay readable?",
-        a: "Yes. The merger copies pages without lowering their quality. If a scan is blurry to start with, rescan it before merging.",
-      },
-      {
-        q: "Does the university see that I used a merging tool?",
-        a: "No. The result is an ordinary PDF with only your pages in it.",
-      },
-    ],
+  {
+    q: "Should I merge everything into one admission PDF?",
+    a: "Only if the portal allows it or has a single upload slot. If it has separate fields for each document, upload them separately as asked.",
+  },
+  {
+    q: "What order do admissions offices like?",
+    a: "Usually the order the application guide lists. If none is given, a sensible order is the application form, transcripts, certificates, CV, motivation letter, then test results.",
+  },
+  {
+    q: "Can I add a title page?",
+    a: "Yes. Create a one-page PDF with your name and a contents list, and put it first in the merge. You can also type the text on the first page with the Text tool.",
+  },
+  {
+    q: "My documents are scans. Will they stay readable?",
+    a: "Yes. The merger copies pages without lowering their quality. If a scan is blurry to start with, rescan it before merging.",
+  },
+  {
+    q: "Can I merge a certificate with its legalisation or translation?",
+    a: "Yes. If a university asks for a certificate together with its legalisation or sworn translation, add the original first and the legalisation and translation pages right after it, then merge them into one PDF. Check the application guide, because some universities want them as one file and some want them separate.",
+  },
+  {
+    q: "What if my merged PDF is too large for the portal?",
+    a: "Check the portal's file size limit first. If the file is too big, rescan your pages at a lower resolution or compress the scanned images before merging, then merge again. Keep the text readable, because a clear PDF matters more than a small one.",
+  },
+  {
+    q: "How should I name my admission PDF?",
+    a: "Follow the university's instructions if it gives a file name format. If it does not, use something clear such as Lastname-Firstname-Admission-Documents.pdf, without spaces or special characters.",
+  },
+  {
+    q: "Will the university know that I used a merging tool?",
+    a: "The merged file is an ordinary PDF that contains only your pages. Universities only need the documents to be complete, in the right order and easy to read.",
+  },
+],
     related: [
-      "merge-degree-and-transcript-pdf",
-      "merge-pdf-for-job-application",
-      "merge-pdf-for-visa-application",
-      "merge-pdf",
-    ],
+  "merge-scanned-documents-into-one-pdf",
+  "merge-degree-and-transcript-pdf",
+  "merge-scanned-documents-into-one-pdf",
+  "merge-pdf-for-visa-application",
+  "merge-pdf",
+],
   }),
 
   page({
@@ -756,7 +770,7 @@ export const mergePdfSeoPages: SeoPage[] = [
     ],
     related: [
       "merge-large-pdf-files",
-      "image-to-pdf",
+      "merge-degree-and-transcript-pdf",
       "merge-pdf",
       "merge-pdf-for-visa-application",
       "merge-invoices-and-receipts-into-one-pdf",
@@ -863,12 +877,12 @@ export const mergePdfSeoPages: SeoPage[] = [
 
   page({
     slug: "merge-degree-and-transcript-pdf",
-    title: "Merge Degree and Transcript Into One PDF - Free",
-    h1: "Merge Your Degree and Transcript Into One PDF",
-    description:
-      "Combine your degree certificate, transcripts and mark sheets into one PDF for admissions, jobs or attestation in Pakistan.",
+    title: "Merge Degree, Transcripts & Mark Sheets Into One PDF - Free",
+    h1: "Merge Your Degree, Transcripts and Mark Sheets Into One PDF",
+   description:
+  "Combine degree certificate, transcripts and mark sheets into one PDF for admissions, jobs or attestation in Pakistan. Free and private in your browser.",
     intro:
-      "Whether you are applying abroad, for a job, or preparing papers for attestation, you often need the degree, the transcript and the semester mark sheets in one document. Here you can join them in the right order, remove blank pages and keep everything private on your device. Always check the exact requirements of the office or university that will receive the file.",
+  "Whether you are applying abroad, for a job, or preparing papers for attestation, you often need the degree, the transcripts and the semester mark sheets in one document. Here you can join them in the right order, remove blank pages and keep everything private on your device. If your documents are still photos or scans, turn them into PDFs first with Image to PDF, then merge them here. Always check the exact requirements of the office or university that will receive the file.",
     steps: [
       "Gather the PDFs of your degree, transcript and mark sheets (convert photos with Image to PDF first).",
       "Add them to the Merge PDF tool.",
@@ -877,32 +891,46 @@ export const mergePdfSeoPages: SeoPage[] = [
       "Delete duplicates or blank pages in the editor, then click Download PDF.",
     ],
     faqs: [
-      {
-        q: "Is a merged degree and transcript PDF accepted for admissions?",
-        a: "Often yes for online applications, but each university decides. Read its guidelines on file format, naming and the number of documents.",
-      },
-      {
-        q: "Can I use a merged PDF for attestation?",
-        a: "Attestation offices have their own procedures, and they usually work with the original or attested documents. Use the merged PDF only for what they ask you to submit digitally.",
-      },
-      {
-        q: "How do I keep semester mark sheets in order?",
-        a: "Name the files 01, 02, 03 and so on before adding them, then confirm the order on the file cards. You can also drag pages in the editor afterwards.",
-      },
-      {
-        q: "Can I keep the quality of my scanned certificate?",
-        a: "Yes. The pages are copied as they are, without recompression. If the scan is poor, rescan before merging.",
-      },
-      {
-        q: "Are my academic documents uploaded anywhere?",
-        a: "No. Everything is processed in your browser, and nothing is sent to a server.",
-      },
-    ],
+  {
+    q: "Is a merged degree and transcript PDF accepted for admissions?",
+    a: "Often yes for online applications, but each university decides. Read its guidelines on file format, naming and the number of documents.",
+  },
+  {
+    q: "Can I use a merged PDF for attestation?",
+    a: "Attestation offices have their own procedures, and they usually work with the original or attested documents. Use the merged PDF only for what they ask you to submit digitally.",
+  },
+  {
+    q: "How do I keep semester mark sheets in order?",
+    a: "Name the files 01, 02, 03 and so on before adding them, then confirm the order on the file cards. You can also drag pages in the editor afterwards.",
+  },
+  {
+    q: "Can I keep the quality of my scanned certificate?",
+    a: "Yes. The pages are copied as they are, without recompression. If the scan is poor, rescan before merging.",
+  },
+  {
+    q: "Are my academic documents uploaded anywhere?",
+    a: "No. Everything is processed in your browser, and nothing is sent to a server.",
+  },
+  {
+    q: "Can I merge more than one transcript into the same PDF?",
+    a: "Yes. Add all your transcripts and mark sheets, then arrange them in the order the office asks for. If you studied at more than one institution, keep the documents of each institution together.",
+  },
+  {
+    q: "My degree and mark sheets are photos from my phone. What should I do?",
+    a: "Convert each photo to a PDF first with the Image to PDF tool, then add those PDFs here to merge them. Take the photos in good light with the whole page visible so every line is readable.",
+  },
+  {
+    q: "Why is my merged PDF so large?",
+    a: "Scanned and photographed pages can be large files, and merging keeps the pages as they are, so the total size adds up. If a portal has a size limit, rescan the pages at a lower resolution before merging.",
+  },
+],
     related: [
       "merge-pdf-for-university-admission",
       "merge-pdf-for-job-application",
       "merge-cnic-front-back-pdf",
       "image-to-pdf",
+      "merge-scanned-documents-into-one-pdf",
+
     ],
   }),
 

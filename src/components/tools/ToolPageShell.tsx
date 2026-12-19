@@ -60,6 +60,21 @@ export default function ToolPageShell({
               </h2>
               <p className="mt-3 leading-relaxed text-slate-700">{seo.intro}</p>
             </section>
+
+            {seo.sections && seo.sections.length > 0 && (
+              <section className="mt-12 space-y-8">
+                {seo.sections.map((s) => (
+                  <div key={s.heading}>
+                    <h2 className="font-display text-2xl font-bold text-brand-900">
+                      {s.heading}
+                    </h2>
+                    <p className="mt-3 leading-relaxed text-slate-700">
+                      {s.body}
+                    </p>
+                  </div>
+                ))}
+              </section>
+            )}
           </>
         )}
 

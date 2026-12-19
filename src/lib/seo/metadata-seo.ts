@@ -7,41 +7,104 @@ export const metadataSeoPages: SeoPage[] = [
   {
     slug: "image-metadata-viewer",
     tool: "image-video-metadata-viewer",
-    title: "Image Metadata Viewer Free | Tool Axiis",
-    h1: "Image Metadata Viewer",
+    title: "Metadata Viewer & Checker: View EXIF Data Free | Tool Axiis",
+    h1: "Metadata Viewer & Checker for Images, Photos & Videos",
     description:
-      "View hidden image details, EXIF data, camera settings, dates and GPS information with this free online image metadata viewer.",
+      "Free online metadata viewer and checker. View EXIF data, camera, date taken, software and GPS location of photos, images and videos. Private, no upload.",
     intro:
-      "Images can contain more information than the picture itself. Depending on the format and the way the image was saved, this information may include the camera model, capture date, exposure settings, GPS coordinates and editing software. Upload an image to inspect the metadata available inside it. Processing happens in your browser, so your file is not uploaded.",
+      "Use this free metadata viewer and meta data checker to see the hidden information stored inside a photo, image or video. Add a file and the tool reads the metadata that is actually present, such as the camera or phone model, the date it was taken, the software used and GPS location. Your file is processed in your browser, so it is not uploaded to a server. No account or software installation is needed.",
+    sections: [
+      {
+        heading: "What is metadata and EXIF data?",
+        body: "Metadata is information saved together with a file, separate from the picture or video you see. In photos, most of it is stored in a standard called EXIF, which is why a metadata viewer is often called an EXIF data viewer. Your camera or phone writes it automatically when a photo is taken, and editing software can add or change it later.",
+      },
+      {
+        heading: "What can this metadata checker show?",
+        body: "Depending on the file, you can see the camera or phone model, lens details, exposure settings such as ISO, aperture and shutter speed, the date and time the photo was taken, image dimensions, orientation, the software that last saved the file and GPS coordinates. For videos, details such as duration, resolution, frame rate and creation date are shown when they are stored in the file. The tool reads common photo formats, including JPG, PNG and HEIC photos from an iPhone, as well as common video files.",
+      },
+      {
+        heading: "How to check metadata on your phone or computer",
+        body: "The viewer runs in your web browser, so the steps are the same on Android, iPhone, Windows and Mac. Choose the file from your device, add it to the viewer and read the results. For the fullest information, use the original file straight from your camera or phone rather than a copy that was sent through a messaging app.",
+      },
+      {
+        heading: "Can metadata show when and where a photo was taken?",
+        body: "Often, yes. If the original capture date and GPS coordinates are stored in the file, the checker displays them, and a software tag can show which application last saved the image. Keep in mind that metadata can be edited or removed, so it is a useful clue rather than proof. It cannot reliably tell you whether a photo is original or has been edited.",
+      },
+      {
+        heading: "Why does my photo show little or no metadata?",
+        body: "Screenshots usually contain very little camera information. Many messaging apps, social networks and websites also remove or change metadata when an image is uploaded, downloaded or compressed. Some cameras simply record less detail than others. A missing field is normal and does not by itself mean a photo was edited.",
+      },
+      {
+        heading: "Is it private? Can anyone see photo metadata?",
+        body: "Anyone who receives the original file can read its metadata, including GPS location if it was recorded. That is why it is worth checking a photo before you share it. This viewer processes your file inside your browser, so nothing is sent to our server, and viewing metadata never changes the original file. If you find details you would rather keep private, use the metadata remover to create a cleaned copy before sending the image to someone else.",
+      },
+    ],
     steps: [
-      "Open the image metadata viewer.",
-      "Select or drag an image into the upload area.",
-      "Wait while the tool reads the available metadata.",
-      "Review the image details, EXIF fields and any GPS or camera information found.",
+      "Open the metadata viewer and select or drag your photo, image or video into the upload area.",
+      "Wait a moment while the tool reads the metadata stored in the file.",
+      "Review the camera, date taken, software, EXIF, GPS and file details that are available.",
+      "If you find details you want to keep private, use the metadata remover before sharing.",
     ],
     faqs: [
       {
-        q: "What is image metadata?",
-        a: "Image metadata is information stored alongside an image, such as its dimensions, format, camera details, date, software information and sometimes GPS coordinates.",
+        q: "How do I view metadata?",
+        a: "Select your photo, image or video, add it to the metadata viewer and read the results. The tool shows the camera, date, software, EXIF, GPS and file details that are stored in the file.",
       },
       {
-        q: "Can I view EXIF data with this tool?",
-        a: "Yes. When EXIF information is present and readable, the viewer can display available camera, exposure, date and location details.",
+        q: "How can I check metadata online for free?",
+        a: "Use this online metadata checker. It is free, runs in your web browser and needs no account or software installation.",
       },
       {
-        q: "Are my images uploaded to a server?",
-        a: "No. The image is processed inside your browser and is not sent to our server.",
+        q: "What is a meta data checker?",
+        a: "A meta data checker reads the hidden information saved inside a file and displays it, so you can see how, when and with what device a photo or video was created.",
+      },
+      {
+        q: "What is EXIF data?",
+        a: "EXIF is a standard used to store camera details inside a photo, such as the device model, date taken, exposure settings and sometimes GPS coordinates. This viewer shows EXIF data when it is present and readable.",
+      },
+      {
+        q: "How do I check the metadata of an image on my phone?",
+        a: "Open this page in your phone's browser, choose the image from your gallery and read the results. HEIC photos from an iPhone are supported.",
+      },
+      {
+        q: "Can I check the date a photo was taken?",
+        a: "Yes, if the original capture date is stored in the file. Files shared through apps may have a missing or changed date, so check the original file for the most reliable result.",
+      },
+      {
+        q: "Can I see where a photo was taken?",
+        a: "If the camera or phone recorded GPS coordinates and they are still in the file, the viewer can show them. Many apps remove location data, so some photos show none.",
+      },
+      {
+        q: "Can I see which software was used on an image?",
+        a: "If the file contains a software or editing tag, the viewer can display it. Some applications remove or change this information, so it is not always available.",
+      },
+      {
+        q: "Can metadata tell me whether a photo was edited?",
+        a: "Metadata may contain software or editing information, but it cannot reliably prove whether a photo has been edited. Some applications also remove or change metadata.",
+      },
+      {
+        q: "Can anyone see photo metadata?",
+        a: "Anyone who has the original file can read its metadata with a viewer like this one. Check a photo for GPS location and other details before sharing it, and remove them if you want to keep them private.",
+      },
+      {
+        q: "How do I view video metadata?",
+        a: "Add the video file to the viewer. When the information is stored in the file, you can see details such as duration, resolution, frame rate, creation date and device information.",
+      },
+      {
+        q: "Is my file uploaded, and does viewing metadata change it?",
+        a: "No to both. The viewer reads the file inside your browser, nothing is sent to our server and the original file is not modified.",
       },
     ],
     preset: {},
     related: [
       "exif-viewer",
-      "photo-metadata-viewer",
+      "heic-metadata-viewer",
       "metadata-remover",
+      "remove-photo-metadata-online",
+      "remove-metadata-before-sharing-photos",
     ],
     published: true,
   },
-
   {
     slug: "exif-viewer",
     tool: "image-video-metadata-viewer",
@@ -112,10 +175,10 @@ export const metadataSeoPages: SeoPage[] = [
     preset: {},
     related: [
       "image-metadata-viewer",
-      "check-photo-metadata",
+      
       "remove-photo-metadata-online",
     ],
-    published: true,
+    published: false,
   },
 
      {
@@ -173,11 +236,11 @@ export const metadataSeoPages: SeoPage[] = [
     ],
     preset: {},
     related: [
-      "photo-metadata-viewer",
+      "image-metadata-viewer",
       "exif-viewer",
       "remove-metadata-before-sharing-photos",
     ],
-    published: true,
+    published: false,
   },
   {
     slug: "view-gps-location-in-photo",
@@ -250,7 +313,7 @@ export const metadataSeoPages: SeoPage[] = [
     related: [
       "exif-viewer",
       "image-metadata-viewer",
-      "photo-metadata-viewer",
+     
     ],
     published: true,
   },
@@ -452,7 +515,7 @@ export const metadataSeoPages: SeoPage[] = [
     related: [
       "remove-image-metadata",
       "exif-remover",
-      "photo-metadata-viewer",
+      "image-metadata-viewer",
     ],
     published: true,
   },
@@ -492,7 +555,7 @@ export const metadataSeoPages: SeoPage[] = [
     related: [
       "remove-image-metadata",
       "remove-gps-location-from-photo",
-      "check-photo-metadata",
+      "image-metadata-viewer",
     ],
     published: true,
   },

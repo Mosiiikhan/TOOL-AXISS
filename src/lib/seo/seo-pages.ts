@@ -881,9 +881,17 @@ export const seoPages: SeoPage[] = [
       q: "Does this converter upload my JFIF image?",
       a: "No. Tool Axiis converts the image in your browser, so the file does not need to be uploaded to a server.",
     },
+    {
+  q: "What is a JFIF file?",
+  a: "JFIF is a file format for JPEG images, so a .jfif file is basically a JPEG picture. Some browsers and apps save downloaded images with the .jfif extension. You can convert it to WebP, JPG or PNG with this tool.",
+},
+{
+  q: "Is JIFF the same as JFIF?",
+  a: "JIFF is a common misspelling of JFIF. The file extension is .jfif, and this converter handles those files.",
+},
   ],
   preset: { outputFormat: "webp", accept: "image/jpeg,.jfif" },
-  related: ["jfif-to-jpg", "jfif-to-png", "jpg-to-webp"],
+  related: ["jfif-to-jpg", "jfif-to-png", "jpg-to-webp", "heic-to-webp", "webp-to-jpg"],
   published: true,
 },
 
@@ -1055,52 +1063,16 @@ export const seoPages: SeoPage[] = [
       q: "Is GIF to JPG conversion free?",
       a: "Yes. Tool Axiis provides free GIF to JPG conversion in your browser, without an account.",
     },
-  ],
-  preset: { outputFormat: "jpg", accept: "image/gif,.gif" },
-  related: ["gif-to-png", "png-to-jpg", "webp-to-jpg"],
-  published: true,
-},
-{
-  slug: "gif-to-jpg",
-  tool: "image-converter",
-  title: "GIF to JPG Converter Online Free | Tool Axiis",
-  h1: "Convert GIF to JPG Online",
-  description:
-    "Convert GIF images to JPG online for free. Create a JPG picture for forms and apps in your browser, with no signup or upload.",
-  intro:
-    "Convert GIF to JPG when a website, form or app asks for a JPG or JPEG image instead of GIF. Add your GIF file and create a JPG version directly in your browser, without uploading it to a server. JPG is a still image format, so an animated GIF becomes a still image rather than remaining animated. JPG also does not support transparency, so transparent areas are filled with a solid background.",
-  steps: [
-    "Add your .gif image to the converter.",
-    "Choose JPG as the output format and adjust quality if available.",
-    "Check the preview, keeping in mind that the result is a still image.",
-    "Download the converted JPG file.",
-  ],
-  faqs: [
-    {
-      q: "How can I convert GIF to JPG online?",
-      a: "Add your GIF image, select JPG as the output format, start the conversion and download the JPG result.",
-    },
-    {
-      q: "Will my animated GIF still move after converting to JPG?",
-      a: "No. JPG is a still image format. The converted result is a still picture, not an animation.",
-    },
-    {
-      q: "What happens to transparent areas when converting GIF to JPG?",
-      a: "JPG does not support transparency. Transparent areas in the GIF are filled with a solid background in the JPG result.",
-    },
-    {
-      q: "Why convert GIF to JPG?",
-      a: "Some forms, websites and apps request JPG or JPEG images. Converting a GIF to JPG can make a still image suitable for those upload requirements.",
-    },
-    {
-      q: "Is GIF to JPG conversion free?",
-      a: "Yes. Tool Axiis provides free GIF to JPG conversion in your browser, without an account.",
+        {
+      q: "Can I turn a GIF into an image?",
+      a: "Yes. This tool turns your GIF into a still JPG image that you can use where an animated file is not accepted.",
     },
   ],
   preset: { outputFormat: "jpg", accept: "image/gif,.gif" },
   related: ["gif-to-png", "png-to-jpg", "webp-to-jpg"],
   published: true,
 },
+
 {
   slug: "bmp-to-jpg",
   tool: "image-converter",
@@ -1717,6 +1689,7 @@ export const seoPages: SeoPage[] = [
     "resize-image-in-pixels",
     "resize-image-for-youtube-thumbnail",
     "compress-image-to-100kb",
+    "resize-image-to-500x500",
   ],
   published: true,
 },
@@ -1817,6 +1790,8 @@ export const seoPages: SeoPage[] = [
     "resize-image-in-pixels",
     "resize-image-for-youtube-thumbnail",
     "resize-image-to-1280x720",
+    "resize-image-to-500x500",
+    
     
   ],
   published: true,
@@ -1865,12 +1840,12 @@ export const seoPages: SeoPage[] = [
 {
   slug: "resize-image-to-500x500",
   tool: "image-resizer",
-  title: "Resize Image to 500x500 Pixels Online Free | Tool Axiis",
-  h1: "Resize Image to 500 x 500 Pixels (Square)",
+  title: "Resize Image to 500x500 px (500 by 500) Free | Tool Axiis",
+  h1: "Resize Image to 500x500 Pixels (500 x 500 px Square)",
   description:
-    "Resize any image to 500x500 pixels online for free. Make a square profile picture, icon or thumbnail. Choose crop or stretch. No signup or upload.",
+    "Resize any photo to 500x500 px (500 by 500) online for free. Make a square profile picture, icon or thumbnail. Crop or stretch. No signup or upload.",
   intro:
-    "Need to resize an image to 500x500 (500 by 500) pixels? This square size is popular for profile pictures, avatars, icons, small thumbnails and product images. Add your photo and the 500 x 500 preset is applied for you. If your picture is rectangular, choose Crop to fit to fill the square by trimming the edges, or Stretch to keep the whole image while changing its proportions. Preview the result before you download. For a profile picture, keep your face near the centre of the original photo so it stays visible after cropping. Your image is processed in your browser and is never uploaded.",
+    "Need to resize an image to 500x500 pixels (500 by 500 px)? This square size, also written 500 x 500 or 500*500, is popular for profile pictures, avatars, icons, small thumbnails and product images. Add your photo and the 500x500 preset is applied for you, so both the width and the height are set to 500 pixels. If your picture is rectangular, choose Crop to fit to fill the square by trimming the edges, or Stretch to keep the whole image while changing its proportions. Preview the 500x500 image before you download it. For a profile picture, keep your face near the centre of the original photo so it stays visible after cropping. Your image is processed in your browser and is never uploaded.",
   steps: [
     "Add the image you want to resize to 500x500.",
     "Keep the size set to 500 x 500 pixels.",
@@ -1902,6 +1877,18 @@ export const seoPages: SeoPage[] = [
       q: "Will a 500 x 500 image look blurry?",
       a: "It depends on the original resolution. A large, clear source usually gives a better result than a small image enlarged to 500 x 500 pixels.",
     },
+    {
+  q: "Is 500x500 the same as 500 x 500, 500*500 and 500 by 500?",
+  a: "Yes. 500x500, 500 x 500, 500*500 and 500 by 500 all mean the same size: 500 pixels wide and 500 pixels tall, which makes a square image.",
+},
+{
+  q: "How many KB is a 500x500 pixel image?",
+  a: "The file size depends on the format and how detailed the picture is. A 500x500 JPG is usually small, but a PNG or a very detailed photo can be larger. If you need a specific file size, resize first and then use our image compressor.",
+},
+{
+  q: "What if I only need the width to be 500 pixels?",
+  a: "A 500x500 image sets both the width and the height to 500 pixels. If you only need a width of 500 pixels, use our Resize Image in Pixels page, enter 500 as the width and keep the aspect ratio locked so the height adjusts automatically. Unlock it if you want to set the height yourself.",
+},
   ],
   preset: { width: 500, height: 500 },
   related: [
@@ -1930,28 +1917,40 @@ export const seoPages: SeoPage[] = [
     "Download the converted PNG images individually or use Download all.",
   ],
   faqs: [
-    {
-      q: "How do I convert an iPhone photo to PNG?",
-      a: "Add your supported iPhone photo, keep PNG selected and download the converted image. The process runs in your browser without requiring an application or account.",
-    },
-    {
-      q: "Should I convert iPhone photos to PNG or JPG?",
-      a: "Choose JPG for smaller files that are easier to share, email and upload. Choose PNG when you want lossless output for further editing and your application supports PNG.",
-    },
-    {
-      q: "Why is my PNG much larger than the original iPhone photo?",
-      a: "iPhones commonly use HEIC to store photos efficiently, while PNG uses a different compression method. Converting a photograph to PNG can therefore increase its file size significantly.",
-    },
-    {
-      q: "Does PNG improve the quality of an iPhone photo?",
-      a: "No. PNG avoids introducing additional lossy compression, but it cannot recover image details that were already lost in the original photo.",
-    },
-  ],
+  {
+    q: "How do I convert an iPhone photo to PNG?",
+    a: "Add your supported iPhone photo, keep PNG selected and download the converted image. The process runs in your browser without requiring an application or account.",
+  },
+  {
+    q: "Should I convert iPhone photos to PNG or JPG?",
+    a: "Choose JPG for smaller files that are easier to share, email and upload. Choose PNG when you want lossless output for further editing and your application supports PNG.",
+  },
+  {
+    q: "Why is my PNG much larger than the original iPhone photo?",
+    a: "iPhones commonly use HEIC to store photos efficiently, while PNG uses a different compression method. Converting a photograph to PNG can therefore increase its file size significantly.",
+  },
+  {
+    q: "Does PNG improve the quality of an iPhone photo?",
+    a: "No. PNG avoids introducing additional lossy compression, but it cannot recover image details that were already lost in the original photo.",
+  },
+  {
+    q: "Can I convert an iPhone photo to PNG on my iPhone without an app?",
+    a: "Yes. Open this page in your iPhone browser, choose your photos, convert them to PNG and save the result. Nothing needs to be installed, and your photos are converted in your browser instead of being uploaded.",
+  },
+  {
+    q: "Will my PNG have a transparent background?",
+    a: "No. Converting a photo to PNG keeps the photo as it is. PNG can support transparency, but a normal iPhone photo has no transparent areas unless the background is removed with another tool.",
+  },
+  {
+    q: "How can I make my iPhone save photos as JPG instead of HEIC?",
+    a: "On many iPhones you can open Settings, go to Camera, choose Formats and select Most Compatible. New photos are then saved as JPG instead of HEIC. Photos you already took stay in their original format, so you can still convert them here.",
+  },
+],
   preset: {
     outputFormat: "png",
     accept: "image/heic,image/heif,image/jpeg,image/png,.heic,.heif,.jfif",
   },
-  related: ["iphone-photo-to-jpg", "heic-to-png", "iphone-photo-to-webp"],
+  related: ["iphone-photo-to-jpg", "heic-to-png", "iphone-photo-to-webp", "png-to-jpg"],
   published: true,
 },
 {

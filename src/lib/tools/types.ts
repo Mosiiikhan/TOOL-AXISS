@@ -49,6 +49,7 @@ export interface SeoPage {
   preset: ToolPreset;
   related: string[];
   published: boolean;
+  sections?: { heading: string; body: string }[];
 }
 
 // Har tool (workspace) ko page se preset milta hai
