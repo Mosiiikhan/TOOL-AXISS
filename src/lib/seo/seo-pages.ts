@@ -2,6 +2,7 @@ import type { SeoPage } from "../tools/types";
 
 export const seoPages: SeoPage[] = [
   // ---------- COMPRESS ----------
+  
  {
   slug: "compress-image-to-20kb",
   tool: "image-compressor",

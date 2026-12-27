@@ -1,3 +1,4 @@
+
 export type ToolCategory = "image" | "pdf" | "text";
 
 export interface ToolFAQ {
@@ -12,7 +13,15 @@ export interface Tool {
   description: string;
   category: ToolCategory;
   faqs: ToolFAQ[];
+
+  // Optional SEO content for core tool pages
+  h1?: string;
+  intro?: string;
+  steps?: string[];
+  sections?: { heading: string; body: string }[];
+  related?: string[];
 }
+
 export type ToolId =
   | "image-compressor"
   | "image-converter"

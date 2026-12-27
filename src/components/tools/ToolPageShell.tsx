@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { SeoPage, Tool } from "@/lib/tools/types";
@@ -13,7 +14,11 @@ export default function ToolPageShell({
   seo?: SeoPage;
   children: ReactNode;
 }) {
-  const heading = seo ? seo.h1 : tool.title.split(" - ")[0];
+  const heading = seo ? seo.h1 : tool.h1 ?? tool.title.split(" - ")[0];
+
+  const steps = seo?.steps ?? tool.steps;
+  const intro = seo?.intro ?? tool.intro;
+  const sections = seo?.sections ?? tool.sections;
 
   return (
     <main>
@@ -33,49 +38,49 @@ export default function ToolPageShell({
           {children}
         </section>
 
-        {seo && (
-          <>
-            <section className="mt-16">
-              <h2 className="font-display text-2xl font-bold text-brand-900">
-                How to use it
-              </h2>
-              <ol className="mt-5 grid gap-3 sm:grid-cols-2">
-                {seo.steps.map((step, i) => (
-                  <li
-                    key={step}
-                    className="flex gap-4 rounded-2xl border border-brand-300 bg-brand-100 p-4"
-                  >
-                    <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-brand-600 font-display text-lg font-extrabold text-white shadow-md shadow-brand-600/30">
-                      {i + 1}
-                    </span>
-                    <p className="pt-1 text-slate-700">{step}</p>
-                  </li>
-                ))}
-              </ol>
-            </section>
+        {steps && steps.length > 0 && (
+          <section className="mt-16">
+            <h2 className="font-display text-2xl font-bold text-brand-900">
+              How to use it
+            </h2>
+            <ol className="mt-5 grid gap-3 sm:grid-cols-2">
+              {steps.map((step, i) => (
+                <li
+                  key={step}
+                  className="flex gap-4 rounded-2xl border border-brand-300 bg-brand-100 p-4"
+                >
+                  <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-brand-600 font-display text-lg font-extrabold text-white shadow-md shadow-brand-600/30">
+                    {i + 1}
+                  </span>
+                  <p className="pt-1 text-slate-700">{step}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
 
-            <section className="mt-16 rounded-r-2xl border-l-4 border-brand-600 bg-brand-50 p-6 sm:p-8">
-              <h2 className="font-display text-2xl font-bold text-brand-900">
-                About this tool
-              </h2>
-              <p className="mt-3 leading-relaxed text-slate-700">{seo.intro}</p>
-            </section>
+        {intro && (
+          <section className="mt-16 rounded-r-2xl border-l-4 border-brand-600 bg-brand-50 p-6 sm:p-8">
+            <h2 className="font-display text-2xl font-bold text-brand-900">
+              About this tool
+            </h2>
+            <p className="mt-3 leading-relaxed text-slate-700">{intro}</p>
+          </section>
+        )}
 
-            {seo.sections && seo.sections.length > 0 && (
-              <section className="mt-12 space-y-8">
-                {seo.sections.map((s) => (
-                  <div key={s.heading}>
-                    <h2 className="font-display text-2xl font-bold text-brand-900">
-                      {s.heading}
-                    </h2>
-                    <p className="mt-3 leading-relaxed text-slate-700">
-                      {s.body}
-                    </p>
-                  </div>
-                ))}
-              </section>
-            )}
-          </>
+        {sections && sections.length > 0 && (
+          <section className="mt-12 space-y-8">
+            {sections.map((s) => (
+              <div key={s.heading}>
+                <h2 className="font-display text-2xl font-bold text-brand-900">
+                  {s.heading}
+                </h2>
+                <p className="mt-3 leading-relaxed text-slate-700">
+                  {s.body}
+                </p>
+              </div>
+            ))}
+          </section>
         )}
 
         <section className="mt-16">
